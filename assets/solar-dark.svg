@@ -12,13 +12,37 @@
 </defs>
 <g clip-path="url(#frame)">
 <g>
+<style>@media (prefers-reduced-motion: reduce) {
+            .motion { display: none }
+            .still { display: inline }
+        }</style>
 <rect fill="#1c263f" height="128" width="520"/>
+<g class="motion" fill="#ffb567" opacity="0">
+<animate attributeName="opacity" calcMode="spline" dur="8s" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" keyTimes="0;0.5;1" repeatCount="indefinite" values="0.04;0.25;0.04"/>
+<circle cx="389" cy="61" opacity="0.45" r="53"/>
+<circle cx="389" cy="61" r="46"/>
+</g>
 <circle cx="389" cy="61" fill="#ffb567" r="39"/>
-<path d="M332 55h40l-6 2h-34z M402 48h38v1h-44z M340 64h51l-8 2h-43z" fill="#1c263f"/>
+<g class="motion">
+<path d="M263 58Q275 55 289 55Q300 47 317 53Q328 52 335 56L362 58Z M412 33Q426 31 435 31Q448 23 460 28Q472 26 479 30L503 33Z" fill="#ffb567" opacity="0.34">
+<animateTransform attributeName="transform" calcMode="spline" dur="18s" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" keyTimes="0;0.5;1" repeatCount="indefinite" type="translate" values="-19 0;22 0;-19 0"/>
+</path>
+<path d="M312 56Q332 54 343 54Q352 49 366 54L394 56Z M394 43Q410 42 423 39Q432 37 447 41L464 43Z M323 64H388L373 66H323Z" fill="#1c263f" opacity="0.9">
+<animateTransform attributeName="transform" calcMode="spline" dur="12s" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" keyTimes="0;0.5;1" repeatCount="indefinite" type="translate" values="-16 0;19 0;-16 0"/>
+</path>
+</g>
 <path d="M203 105l48-17 11 1 36-19 9 2 17-9 13 7 12-1 27 12 22-9 8 1 38-23 13 5 18-11 45 12v54H203z" fill="#9b6475"/>
 <path d="M155 114l53-12 25 1 37-14 16-1 21-8 16 6 13-1 29 10 21 2 29-8 18-10 14-1 31-20 42 13v46H155z" fill="#514c70"/>
 <path d="M256 100H490v27H256z" fill="#ba7474"/>
-<path d="M365 100h47l-8 2h-35z M377 104h47l-28 2h-31z M355 109l46-1 10 2h-38z M374 113h31l-19 2h-24z M366 119l28-2 6 2z" fill="#ffb567"/>
+<path d="M365 100h47l-8 2h-35z M355 109l46-1 10 2h-38z M366 119l28-2 6 2z" fill="#ffb567"/>
+<g class="motion">
+<path d="M377 104h47l-28 2h-31z M374 113h31l-19 2h-24z" fill="#ffb567">
+<animateTransform attributeName="transform" calcMode="spline" dur="6s" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" keyTimes="0;0.5;1" repeatCount="indefinite" type="translate" values="-6 0;6 0;-6 0"/>
+</path>
+<path d="M375 101h22l-5 1h-17z M365 109h19l-4 1h-16z M382 117h13l-6 1h-10z" fill="#fff3dc">
+<animateTransform attributeName="transform" calcMode="spline" dur="4.8s" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" keyTimes="0;0.5;1" repeatCount="indefinite" type="translate" values="5 0;-5 0;5 0"/>
+</path>
+</g>
 <path d="M0 105Q44 103 89 111T196 109L244 98 261 99 290 94 313 98 347 103 303 105 330 108 279 111 327 116 375 123 413 114 453 109 414 105 448 99 470 87 491 86 520 73V176H0z" fill="#101b2c"/>
 <path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#101b2c" transform="translate(246 85) scale(0.36)"/>
 <path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#101b2c" transform="translate(258 89) scale(0.28)"/>
@@ -31,7 +55,26 @@
 <path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#101b2c" transform="translate(492 63) scale(0.74)"/>
 <path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#101b2c" transform="translate(507 24) scale(1.48)"/>
 <path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#101b2c" transform="translate(520 47) scale(1.12)"/>
-<path d="M284 42q6-1 9 2 3-6 11-6-7 2-10 9-4-4-10-5z M306 30q5 0 7 2 2-4 8-4-5 2-7 7-3-3-8-5z M315 48q4-1 6 1 2-3 6-3-4 2-6 5-2-2-6-3z" fill="#fff1d8"/>
+<g fill="#fff1d8">
+<g class="still" display="none" transform="translate(294 34)">
+<path d="M-11 -5Q-4 -5 0 0Q4 -5 11 -5Q4 -3 0 3Q-4 -3 -11 -5Z" transform="translate(24 0) scale(.85)"/>
+<path d="M-11 -5Q-4 -5 0 0Q4 -5 11 -5Q4 -3 0 3Q-4 -3 -11 -5Z" transform="translate(1 -10) scale(.63)"/>
+<path d="M-11 -5Q-4 -5 0 0Q4 -5 11 -5Q4 -3 0 3Q-4 -3 -11 -5Z" transform="translate(-9 6)"/>
+</g>
+<g class="motion" transform="translate(294 34)">
+<animateTransform attributeName="transform" begin="-3s" dur="20s" repeatCount="indefinite" type="translate" values="252 45;322 27;392 47;462 24;532 38"/>
+<animate attributeName="opacity" begin="-3s" dur="20s" keyTimes="0;0.12;0.83;1" repeatCount="indefinite" values="0;1;1;0"/>
+<path d="M-11 -5Q-4 -5 0 0Q4 -5 11 -5Q4 -3 0 3Q-4 -3 -11 -5Z" transform="translate(24 0) scale(.85)">
+<animate attributeName="d" begin="-1s" dur="3.2s" keyTimes="0;0.1;0.2;0.3;0.42;0.88;1" repeatCount="indefinite" values="M-11 -5Q-4 -5 0 0Q4 -5 11 -5Q4 -3 0 3Q-4 -3 -11 -5Z;M-11 5Q-5 -2 0 0Q5 -2 11 5Q5 1 0 3Q-5 1 -11 5Z;M-11 -5Q-4 -5 0 0Q4 -5 11 -5Q4 -3 0 3Q-4 -3 -11 -5Z;M-11 5Q-5 -2 0 0Q5 -2 11 5Q5 1 0 3Q-5 1 -11 5Z;M-11 -1Q-5 -2 0 0Q5 -2 11 -1Q4 0 0 3Q-4 0 -11 -1Z;M-11 -1Q-5 -2 0 0Q5 -2 11 -1Q4 0 0 3Q-4 0 -11 -1Z;M-11 -5Q-4 -5 0 0Q4 -5 11 -5Q4 -3 0 3Q-4 -3 -11 -5Z"/>
+</path>
+<path d="M-11 -5Q-4 -5 0 0Q4 -5 11 -5Q4 -3 0 3Q-4 -3 -11 -5Z" transform="translate(1 -10) scale(.63)">
+<animate attributeName="d" begin="-1.7s" dur="2.7s" keyTimes="0;0.1;0.2;0.3;0.42;0.88;1" repeatCount="indefinite" values="M-11 -5Q-4 -5 0 0Q4 -5 11 -5Q4 -3 0 3Q-4 -3 -11 -5Z;M-11 5Q-5 -2 0 0Q5 -2 11 5Q5 1 0 3Q-5 1 -11 5Z;M-11 -5Q-4 -5 0 0Q4 -5 11 -5Q4 -3 0 3Q-4 -3 -11 -5Z;M-11 5Q-5 -2 0 0Q5 -2 11 5Q5 1 0 3Q-5 1 -11 5Z;M-11 -1Q-5 -2 0 0Q5 -2 11 -1Q4 0 0 3Q-4 0 -11 -1Z;M-11 -1Q-5 -2 0 0Q5 -2 11 -1Q4 0 0 3Q-4 0 -11 -1Z;M-11 -5Q-4 -5 0 0Q4 -5 11 -5Q4 -3 0 3Q-4 -3 -11 -5Z"/>
+</path>
+<path d="M-11 -5Q-4 -5 0 0Q4 -5 11 -5Q4 -3 0 3Q-4 -3 -11 -5Z" transform="translate(-9 6)">
+<animate attributeName="d" begin="-.3s" dur="3.6s" keyTimes="0;0.1;0.2;0.3;0.42;0.88;1" repeatCount="indefinite" values="M-11 -5Q-4 -5 0 0Q4 -5 11 -5Q4 -3 0 3Q-4 -3 -11 -5Z;M-11 5Q-5 -2 0 0Q5 -2 11 5Q5 1 0 3Q-5 1 -11 5Z;M-11 -5Q-4 -5 0 0Q4 -5 11 -5Q4 -3 0 3Q-4 -3 -11 -5Z;M-11 5Q-5 -2 0 0Q5 -2 11 5Q5 1 0 3Q-5 1 -11 5Z;M-11 -1Q-5 -2 0 0Q5 -2 11 -1Q4 0 0 3Q-4 0 -11 -1Z;M-11 -1Q-5 -2 0 0Q5 -2 11 -1Q4 0 0 3Q-4 0 -11 -1Z;M-11 -5Q-4 -5 0 0Q4 -5 11 -5Q4 -3 0 3Q-4 -3 -11 -5Z"/>
+</path>
+</g>
+</g>
 </g>
 <g>
 <text clip-path="url(#place)" fill="#fff1d8" font-size="15" font-weight="600" x="24" y="29">
