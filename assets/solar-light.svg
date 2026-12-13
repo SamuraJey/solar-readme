@@ -1,0 +1,73 @@
+<svg aria-describedby="details" aria-labelledby="title" font-family="Arial, Helvetica, sans-serif" height="176" role="img" viewBox="0 0 520 176" width="520" xmlns="http://www.w3.org/2000/svg">
+<title id="title">Solar Calendar — Rome, Italy — 2026-12-13</title>
+<desc id="details">Local time (Europe/Rome). Sunrise: 07:29. Solar noon: 12:04. Sunset: 16:39. Daylight: 09:10:05. Night: 14:49:55. Change since yesterday: -37 seconds. Day 347 of 365. Next: December solstice (21 Dec 2026 21:50). March equinox: 20 Mar 15:45, spring begins. June solstice: 21 Jun 10:24, summer begins. September equinox: 23 Sep 02:05, autumn begins. December solstice: 21 Dec 21:50, winter begins. </desc>
+<metadata>solar-calendar-date=2026-12-13</metadata>
+<defs>
+<clipPath id="frame">
+<rect height="176" rx="10" width="520"/>
+</clipPath>
+<clipPath id="place">
+<rect height="42" width="274"/>
+</clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<g>
+<rect fill="#fff3dc" height="128" width="520"/>
+<circle cx="389" cy="61" fill="#ef693e" r="39"/>
+<path d="M332 55h40l-6 2h-34z M402 48h38v1h-44z M340 64h51l-8 2h-43z" fill="#fff3dc"/>
+<path d="M203 105l48-17 11 1 36-19 9 2 17-9 13 7 12-1 27 12 22-9 8 1 38-23 13 5 18-11 45 12v54H203z" fill="#e5af79"/>
+<path d="M155 114l53-12 25 1 37-14 16-1 21-8 16 6 13-1 29 10 21 2 29-8 18-10 14-1 31-20 42 13v46H155z" fill="#788e88"/>
+<path d="M256 100H490v27H256z" fill="#f6cf99"/>
+<path d="M365 100h47l-8 2h-35z M377 104h47l-28 2h-31z M355 109l46-1 10 2h-38z M374 113h31l-19 2h-24z M366 119l28-2 6 2z" fill="#ef693e"/>
+<path d="M0 105Q44 103 89 111T196 109L244 98 261 99 290 94 313 98 347 103 303 105 330 108 279 111 327 116 375 123 413 114 453 109 414 105 448 99 470 87 491 86 520 73V176H0z" fill="#193b40"/>
+<path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#193b40" transform="translate(246 85) scale(0.36)"/>
+<path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#193b40" transform="translate(258 89) scale(0.28)"/>
+<path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#193b40" transform="translate(273 78) scale(0.48)"/>
+<path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#193b40" transform="translate(284 84) scale(0.31)"/>
+<path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#193b40" transform="translate(443 88) scale(0.4)"/>
+<path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#193b40" transform="translate(455 73) scale(0.67)"/>
+<path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#193b40" transform="translate(467 78) scale(0.49)"/>
+<path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#193b40" transform="translate(479 54) scale(0.91)"/>
+<path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#193b40" transform="translate(492 63) scale(0.74)"/>
+<path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#193b40" transform="translate(507 24) scale(1.48)"/>
+<path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#193b40" transform="translate(520 47) scale(1.12)"/>
+<path d="M284 42q6-1 9 2 3-6 11-6-7 2-10 9-4-4-10-5z M306 30q5 0 7 2 2-4 8-4-5 2-7 7-3-3-8-5z M315 48q4-1 6 1 2-3 6-3-4 2-6 5-2-2-6-3z" fill="#1c3640"/>
+</g>
+<g>
+<text clip-path="url(#place)" fill="#1c3640" font-size="15" font-weight="600" x="24" y="29">
+Rome, Italy
+</text>
+<text fill="#1c3640" font-family="Georgia, &apos;Times New Roman&apos;, serif" font-size="38" x="23" y="69">
+9h 10m
+<tspan dx="8" fill="#525c5a" font-family="Arial, Helvetica, sans-serif" font-size="15">daylight</tspan>
+</text>
+<text fill="#525c5a" font-size="14" x="24" y="92">
+Sun, 13 Dec 2026
+</text>
+</g>
+<g>
+<path d="M1 18h24M5 18a8 8 0 0 1 16 0M13 7V0m-4 4 4-4 4 4M5 9 2 6m19 3 3-3" fill="none" stroke="#ffca85" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" transform="translate(36 137)"/>
+<text fill="#c6d5d4" font-size="12" x="74" y="140">
+Sunrise
+</text>
+<text fill="#fff6e5" font-size="19" font-weight="600" x="74" y="161">
+07:29
+</text>
+<path d="M19 11a6 6 0 1 1-12 0 6 6 0 1 1 12 0M13 0v2m0 18v2M2 11h2m18 0h2M5 3l2 2m12 12 2 2M5 19l2-2M19 5l2-2" fill="none" stroke="#ffca85" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" transform="translate(206 137)"/>
+<text fill="#c6d5d4" font-size="12" x="244" y="140">
+Solar noon
+</text>
+<text fill="#fff6e5" font-size="19" font-weight="600" x="244" y="161">
+12:04
+</text>
+<path d="M1 18h24M5 18a8 8 0 0 1 16 0M13 0v7m-4-4 4 4 4-4M5 9 2 6m19 3 3-3" fill="none" stroke="#ffca85" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" transform="translate(390 137)"/>
+<text fill="#c6d5d4" font-size="12" x="428" y="140">
+Sunset
+</text>
+<text fill="#fff6e5" font-size="19" font-weight="600" x="428" y="161">
+16:39
+</text>
+<path d="M158 134v25M348 134v25" stroke="#f6cf99" stroke-opacity="0.3"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+[location]
+name = "Rome, Italy"
+latitude = 41.9028
+longitude = 12.4964
+timezone = "Europe/Rome"
+
+[dashboard]
+title = "Solar Calendar"
+themes = ["light", "dark"]
+
+[output]
+directory = "assets"
