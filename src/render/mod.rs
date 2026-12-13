@@ -13,6 +13,23 @@ const WIDTH: i32 = 520;
 const GOLD: &str = "#ffca85";
 const SECONDARY: &str = "#c6d5d4";
 
+fn oscillate(mut animation: Element, duration: &str, values: &str) -> Element {
+    animation.assign("dur", duration);
+    animation.assign("values", values);
+    animation.assign("repeatCount", "indefinite");
+    animation.assign("calcMode", "spline");
+    animation.assign("keyTimes", "0;0.5;1");
+    animation.assign("keySplines", "0.42 0 0.58 1;0.42 0 0.58 1");
+    animation
+}
+
+fn drift(duration: &str, values: &str) -> Element {
+    let mut animation = Element::new("animateTransform");
+    animation.assign("attributeName", "transform");
+    animation.assign("type", "translate");
+    oscillate(animation, duration, values)
+}
+
 struct Palette {
     sky: &'static str,
     ink: &'static str,
@@ -129,16 +146,109 @@ pub fn render_dashboard(model: &DashboardModel, theme: Theme, layout: Layout) ->
         .to_string())
 }
 
+fn flock(color: &str) -> Group {
+    let mut flight = Element::new("animateTransform");
+    flight.assign("attributeName", "transform");
+    flight.assign("type", "translate");
+    flight.assign("values", "252 45;322 27;392 47;462 24;532 38");
+    flight.assign("dur", "20s");
+    flight.assign("begin", "-3s");
+    flight.assign("repeatCount", "indefinite");
+
+    let mut fade = Element::new("animate");
+    fade.assign("attributeName", "opacity");
+    fade.assign("values", "0;1;1;0");
+    fade.assign("keyTimes", "0;0.12;0.83;1");
+    fade.assign("dur", "20s");
+    fade.assign("begin", "-3s");
+    fade.assign("repeatCount", "indefinite");
+
+    let mut still = Group::new()
+        .set("class", "still")
+        .set("display", "none")
+        .set("transform", "translate(294 34)");
+    let mut birds = Group::new()
+        .set("class", "motion")
+        .set("transform", "translate(294 34)")
+        .add(flight)
+        .add(fade);
+    // Keep the body fixed while the wingtips lift, dip twice and glide.
+    const UP: &str = "M-11 -5Q-4 -5 0 0Q4 -5 11 -5Q4 -3 0 3Q-4 -3 -11 -5Z";
+    const DOWN: &str = "M-11 5Q-5 -2 0 0Q5 -2 11 5Q5 1 0 3Q-5 1 -11 5Z";
+    const GLIDE: &str = "M-11 -1Q-5 -2 0 0Q5 -2 11 -1Q4 0 0 3Q-4 0 -11 -1Z";
+    let wings = format!("{UP};{DOWN};{UP};{DOWN};{GLIDE};{GLIDE};{UP}");
+    for (pose, period, offset) in [
+        ("translate(24 0) scale(.85)", "3.2s", "-1s"),
+        ("translate(1 -10) scale(.63)", "2.7s", "-1.7s"),
+        ("translate(-9 6)", "3.6s", "-.3s"),
+    ] {
+        let mut flap = Element::new("animate");
+        flap.assign("attributeName", "d");
+        flap.assign("values", wings.as_str());
+        flap.assign("keyTimes", "0;0.1;0.2;0.3;0.42;0.88;1");
+        flap.assign("dur", period);
+        flap.assign("begin", offset);
+        flap.assign("repeatCount", "indefinite");
+        let bird = Path::new().set("transform", pose).set("d", UP);
+        still.append(bird.clone());
+        birds.append(bird.add(flap));
+    }
+    Group::new().set("fill", color).add(still).add(birds)
+}
+
+fn clouds(p: &Palette) -> Group {
+    Group::new()
+        .add(Path::new()
+            .set("fill", p.sun)
+            .set("opacity", 0.34)
+            .set("d", "M263 58Q275 55 289 55Q300 47 317 53Q328 52 335 56L362 58Z M412 33Q426 31 435 31Q448 23 460 28Q472 26 479 30L503 33Z")
+            .add(drift("18s", "-19 0;22 0;-19 0")))
+        .add(Path::new()
+            .set("fill", p.sky)
+            .set("opacity", 0.9)
+            .set("d", "M312 56Q332 54 343 54Q352 49 366 54L394 56Z M394 43Q410 42 423 39Q432 37 447 41L464 43Z M323 64H388L373 66H323Z")
+            .add(drift("12s", "-16 0;19 0;-16 0")))
+}
+
 fn landscape(p: &Palette) -> Group {
     let shape = |color: &str, d: &str| Path::new().set("fill", color).set("d", d);
+    let mut style = Element::new("style");
+    style.append(svg::node::Text::new(
+        "@media (prefers-reduced-motion: reduce) {
+            .motion { display: none }
+            .still { display: inline }
+        }",
+    ));
+    let mut pulse = Element::new("animate");
+    pulse.assign("attributeName", "opacity");
+    let halo = Group::new()
+        .set("class", "motion")
+        .add(oscillate(pulse, "8s", "0.04;0.25;0.04"))
+        .set("opacity", 0)
+        .set("fill", p.sun)
+        .add(
+            Circle::new()
+                .set("cx", 389)
+                .set("cy", 61)
+                .set("r", 53)
+                .set("opacity", 0.45),
+        )
+        .add(Circle::new().set("cx", 389).set("cy", 61).set("r", 46));
     let mut scene = Group::new()
+        .add(style)
         .add(Rectangle::new().set("width", WIDTH).set("height", 128).set("fill", p.sky))
+        .add(halo)
         .add(Circle::new().set("cx", 389).set("cy", 61).set("r", 39).set("fill", p.sun))
-        .add(shape(p.sky, "M332 55h40l-6 2h-34z M402 48h38v1h-44z M340 64h51l-8 2h-43z"))
+        .add(clouds(p).set("class", "motion"))
         .add(shape(p.peaks, "M203 105l48-17 11 1 36-19 9 2 17-9 13 7 12-1 27 12 22-9 8 1 38-23 13 5 18-11 45 12v54H203z"))
         .add(shape(p.hills, "M155 114l53-12 25 1 37-14 16-1 21-8 16 6 13-1 29 10 21 2 29-8 18-10 14-1 31-20 42 13v46H155z"))
         .add(shape(p.water, "M256 100H490v27H256z"))
-        .add(shape(p.sun, "M365 100h47l-8 2h-35z M377 104h47l-28 2h-31z M355 109l46-1 10 2h-38z M374 113h31l-19 2h-24z M366 119l28-2 6 2z"))
+        .add(shape(p.sun, "M365 100h47l-8 2h-35z M355 109l46-1 10 2h-38z M366 119l28-2 6 2z"))
+        .add(Group::new().set("class", "motion")
+            .add(shape(p.sun, "M377 104h47l-28 2h-31z M374 113h31l-19 2h-24z")
+                .add(drift("6s", "-6 0;6 0;-6 0")))
+            .add(shape("#fff3dc", "M375 101h22l-5 1h-17z M365 109h19l-4 1h-16z M382 117h13l-6 1h-10z")
+                .add(drift("4.8s", "5 0;-5 0;5 0"))))
         .add(shape(p.forest, "M0 105Q44 103 89 111T196 109L244 98 261 99 290 94 313 98 347 103 303 105 330 108 279 111 327 116 375 123 413 114 453 109 414 105 448 99 470 87 491 86 520 73V176H0z"));
 
     // A single silhouette, repeated at different depths along the two shores.
@@ -160,7 +270,7 @@ fn landscape(p: &Palette) -> Group {
             shape(p.forest, pine).set("transform", format!("translate({x} {y}) scale({scale})")),
         );
     }
-    scene.add(shape(p.ink, "M284 42q6-1 9 2 3-6 11-6-7 2-10 9-4-4-10-5z M306 30q5 0 7 2 2-4 8-4-5 2-7 7-3-3-8-5z M315 48q4-1 6 1 2-3 6-3-4 2-6 5-2-2-6-3z"))
+    scene.add(flock(p.ink))
 }
 
 fn headline(model: &DashboardModel, location: &str, p: &Palette) -> Group {

@@ -29,6 +29,8 @@ Set your location in `config.toml`, generate the images and publish `assets/` in
 
 Times are local. A dash means the event does not occur on that date. The gold dot marks the selected date on the daylight curve, calculated for every local day of the year. The landscape is illustrative, not a live sun position. The SVG title uses `dashboard.title`; its description includes exact daylight and night durations and seasonal events.
 
+The birds, clouds, sunlight and reflections use native SVG animation (SMIL), without scripts or CSS keyframes. A reduced-motion media query hides the animated layers in viewers that honor it. [GitHub does not officially support SVG animation](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files#viewing-images), so both layouts also work as still images.
+
 ## Local setup
 
 Install a current stable Rust toolchain (Rust 1.91 or newer), then:
