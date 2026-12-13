@@ -1,0 +1,21 @@
+[package]
+name = "solar-calendar"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Offline solar calendar dashboard generator"
+
+[dependencies]
+anyhow = "1"
+chrono = "0.4"
+chrono-tz = "0.10"
+clap = { version = "4.6", features = ["derive"] }
+roxmltree = "0.21"
+serde = { version = "1", features = ["derive"] }
+solunatus = { version = "=0.8.1", default-features = false }
+svg = "0.18"
+tempfile = "3"
+toml = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+
