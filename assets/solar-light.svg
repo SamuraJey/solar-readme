@@ -1,7 +1,7 @@
 <svg aria-describedby="details" aria-labelledby="title" font-family="Arial, Helvetica, sans-serif" height="176" role="img" viewBox="0 0 520 176" width="520" xmlns="http://www.w3.org/2000/svg">
-<title id="title">Solar Calendar — Rome, Italy — 2026-12-15</title>
-<desc id="details">Local time (Europe/Rome). Sunrise: 07:30. Solar noon: 12:05. Sunset: 16:39. Daylight: 09:09:03. Night: 14:50:57. Change since yesterday: -28 seconds. Day 349 of 365. Next: December solstice (21 Dec 2026 21:50). March equinox: 20 Mar 15:45, spring begins. June solstice: 21 Jun 10:24, summer begins. September equinox: 23 Sep 02:05, autumn begins. December solstice: 21 Dec 21:50, winter begins. </desc>
-<metadata>solar-calendar-date=2026-12-15</metadata>
+<title id="title">Solar Calendar — Rome, Italy — 2026-12-16</title>
+<desc id="details">Local time (Europe/Rome). Sunrise: 07:31. Solar noon: 12:05. Sunset: 16:39. Daylight: 09:08:37. Night: 14:51:23. Change since yesterday: -26 seconds. Day 350 of 365. Next: December solstice (21 Dec 2026 21:50). March equinox: 20 Mar 15:45, spring begins. June solstice: 21 Jun 10:24, summer begins. September equinox: 23 Sep 02:05, autumn begins. December solstice: 21 Dec 21:50, winter begins. </desc>
+<metadata>solar-calendar-date=2026-12-16</metadata>
 <defs>
 <clipPath id="frame">
 <rect height="176" rx="10" width="520"/>
@@ -85,7 +85,7 @@ Rome, Italy
 <tspan dx="8" fill="#525c5a" font-family="Arial, Helvetica, sans-serif" font-size="15">daylight</tspan>
 </text>
 <text fill="#525c5a" font-size="14" x="24" y="92">
-Tue, 15 Dec 2026
+Wed, 16 Dec 2026
 </text>
 </g>
 <g>
@@ -94,7 +94,7 @@ Tue, 15 Dec 2026
 Sunrise
 </text>
 <text fill="#fff6e5" font-size="19" font-weight="600" x="74" y="161">
-07:30
+07:31
 </text>
 <path d="M19 11a6 6 0 1 1-12 0 6 6 0 1 1 12 0M13 0v2m0 18v2M2 11h2m18 0h2M5 3l2 2m12 12 2 2M5 19l2-2M19 5l2-2" fill="none" stroke="#ffca85" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" transform="translate(206 137)"/>
 <text fill="#c6d5d4" font-size="12" x="244" y="140">
