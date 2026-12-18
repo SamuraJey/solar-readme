@@ -26,7 +26,7 @@ pub enum Command {
         #[arg(long, value_parser = parse_date, conflicts_with = "daily")]
         date: Option<NaiveDate>,
 
-        /// Skip an already published local date and reject missed dates
+        /// Skip an already published local date
         #[arg(long)]
         daily: bool,
 

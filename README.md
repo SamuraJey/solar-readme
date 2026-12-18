@@ -65,7 +65,7 @@ Commit authorship is configured for the repository, never taken from whoever sta
 
 Running the Rust CLI locally does not create a Git commit: a subsequent manual commit uses that person's local Git author identity.
 
-Schedule attempts run every six hours; GitHub may delay or drop them or deactivate a schedule for an inactive public repository. A missed local date is diagnosed, not silently backfilled. Resolve it explicitly with a dated local generation before enabling another daily run. GitHub decides contribution attribution; a linked author email and a standalone repository/default-branch commit are necessary but do not guarantee a particular calendar square. [Contribution criteria](https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference#contribution-criteria-for-commits), [noreply address formats](https://docs.github.com/en/account-and-profile/reference/email-addresses-reference#your-noreply-email-address).
+Schedule attempts run hourly; GitHub may delay or drop them or deactivate a schedule for an inactive public repository. The dashboard uses the date in the configured timezone (Europe/Rome by default), and the next successful run updates it even if earlier dates were missed. Missed dates are not backfilled. GitHub decides contribution attribution; a linked author email and a standalone repository/default-branch commit are necessary but do not guarantee a particular calendar square. [Contribution criteria](https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference#contribution-criteria-for-commits), [noreply address formats](https://docs.github.com/en/account-and-profile/reference/email-addresses-reference#your-noreply-email-address).
 
 ## Local quality checks
 

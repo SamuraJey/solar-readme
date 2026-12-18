@@ -388,7 +388,7 @@ fn svg_is_deterministic_well_formed_and_escapes_user_text_in_both_themes() {
 }
 
 #[test]
-fn cli_daily_is_idempotent_and_rejects_future_and_stale_artifacts() {
+fn cli_daily_is_idempotent_and_rejects_future_artifacts() {
     // Drive the daily policy at a fixed date so CI cannot cross UTC midnight.
     let temporary = tempdir().unwrap();
     let config = config_file(temporary.path());
@@ -459,12 +459,7 @@ fn cli_daily_is_idempotent_and_rejects_future_and_stale_artifacts() {
             .status
             .success()
     );
-    assert!(
-        daily_is_current(&output_dir, &[Theme::Light, Theme::Dark], today)
-            .unwrap_err()
-            .to_string()
-            .contains("missed publication")
-    );
+    assert!(!daily_is_current(&output_dir, &[Theme::Light, Theme::Dark], today).unwrap());
 }
 
 #[test]

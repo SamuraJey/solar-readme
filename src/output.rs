@@ -54,7 +54,6 @@ fn existing_date(content: &str) -> Option<NaiveDate> {
 }
 
 /// Skip only when all configured artifacts are valid and carry today's local date.
-/// A gap in the publication dates is reported instead of silently filling it.
 pub fn daily_is_current(dir: &Path, themes: &[Theme], today: NaiveDate) -> Result<bool> {
     let mut all_current = true;
     for path in themes
@@ -73,12 +72,6 @@ pub fn daily_is_current(dir: &Path, themes: &[Theme], today: NaiveDate) -> Resul
             Some(date) if date > today => {
                 bail!(
                     "{} has a dashboard date in the future: {date}",
-                    path.display()
-                );
-            }
-            Some(date) if date < today.pred_opt().unwrap_or(today) => {
-                bail!(
-                    "{} is dated {date}; missed publication date(s) before {today}; run a dated generate explicitly to recover",
                     path.display()
                 );
             }
