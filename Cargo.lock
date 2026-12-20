@@ -1633,9 +1633,9 @@ dependencies = [
 
 [[package]]
 name = "solunatus"
-version = "0.8.1"
+version = "0.8.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bef332e12acf62dd525c203bf0de47fd01d2e88538605a6712514fa2b4e27bf9"
+checksum = "822a381627166b2229e126204baa6dcc93d1d836a7bea645de976b0c4395e327"
 dependencies = [
  "anyhow",
  "chrono",
