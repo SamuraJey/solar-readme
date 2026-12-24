@@ -1,7 +1,7 @@
 <svg aria-describedby="details" aria-labelledby="title" font-family="Arial, Helvetica, sans-serif" height="176" role="img" viewBox="0 0 520 176" width="520" xmlns="http://www.w3.org/2000/svg">
-<title id="title">Solar Calendar — Rome, Italy — 2026-12-23</title>
-<desc id="details">Local time (Europe/Rome). Sunrise: 07:35. Solar noon: 12:09. Sunset: 16:42. Daylight: 09:07:41. Night: 14:52:19. Change since yesterday: +5 seconds. Day 357 of 365. Next: March equinox (20 Mar 2027 21:24). March equinox: 20 Mar 15:45, spring begins. June solstice: 21 Jun 10:24, summer begins. September equinox: 23 Sep 02:05, autumn begins. December solstice: 21 Dec 21:50, winter begins. </desc>
-<metadata>solar-calendar-date=2026-12-23</metadata>
+<title id="title">Solar Calendar — Rome, Italy — 2026-12-24</title>
+<desc id="details">Local time (Europe/Rome). Sunrise: 07:35. Solar noon: 12:09. Sunset: 16:43. Daylight: 09:07:50. Night: 14:52:10. Change since yesterday: +9 seconds. Day 358 of 365. Next: March equinox (20 Mar 2027 21:24). March equinox: 20 Mar 15:45, spring begins. June solstice: 21 Jun 10:24, summer begins. September equinox: 23 Sep 02:05, autumn begins. December solstice: 21 Dec 21:50, winter begins. </desc>
+<metadata>solar-calendar-date=2026-12-24</metadata>
 <defs>
 <clipPath id="frame">
 <rect height="176" rx="10" width="520"/>
@@ -85,7 +85,7 @@ Rome, Italy
 <tspan dx="8" fill="#c2c7dc" font-family="Arial, Helvetica, sans-serif" font-size="15">daylight</tspan>
 </text>
 <text fill="#c2c7dc" font-size="14" x="24" y="92">
-Wed, 23 Dec 2026
+Thu, 24 Dec 2026
 </text>
 </g>
 <g>
@@ -108,7 +108,7 @@ Solar noon
 Sunset
 </text>
 <text fill="#fff6e5" font-size="19" font-weight="600" x="428" y="161">
-16:42
+16:43
 </text>
 <path d="M158 134v25M348 134v25" stroke="#ba7474" stroke-opacity="0.3"/>
 </g>
