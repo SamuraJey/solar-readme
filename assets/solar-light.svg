@@ -1,7 +1,7 @@
 <svg aria-describedby="details" aria-labelledby="title" font-family="Arial, Helvetica, sans-serif" height="176" role="img" viewBox="0 0 520 176" width="520" xmlns="http://www.w3.org/2000/svg">
-<title id="title">Solar Calendar — Rome, Italy — 2026-12-27</title>
-<desc id="details">Local time (Europe/Rome). Sunrise: 07:36. Solar noon: 12:11. Sunset: 16:45. Daylight: 09:08:42. Night: 14:51:18. Change since yesterday: +22 seconds. Day 361 of 365. Next: March equinox (20 Mar 2027 21:24). March equinox: 20 Mar 15:45, spring begins. June solstice: 21 Jun 10:24, summer begins. September equinox: 23 Sep 02:05, autumn begins. December solstice: 21 Dec 21:50, winter begins. </desc>
-<metadata>solar-calendar-date=2026-12-27</metadata>
+<title id="title">Solar Calendar — Rome, Italy — 2026-12-28</title>
+<desc id="details">Local time (Europe/Rome). Sunrise: 07:37. Solar noon: 12:11. Sunset: 16:46. Daylight: 09:09:07. Night: 14:50:53. Change since yesterday: +25 seconds. Day 362 of 365. Next: March equinox (20 Mar 2027 21:24). March equinox: 20 Mar 15:45, spring begins. June solstice: 21 Jun 10:24, summer begins. September equinox: 23 Sep 02:05, autumn begins. December solstice: 21 Dec 21:50, winter begins. </desc>
+<metadata>solar-calendar-date=2026-12-28</metadata>
 <defs>
 <clipPath id="frame">
 <rect height="176" rx="10" width="520"/>
@@ -85,7 +85,7 @@ Rome, Italy
 <tspan dx="8" fill="#525c5a" font-family="Arial, Helvetica, sans-serif" font-size="15">daylight</tspan>
 </text>
 <text fill="#525c5a" font-size="14" x="24" y="92">
-Sun, 27 Dec 2026
+Mon, 28 Dec 2026
 </text>
 </g>
 <g>
@@ -94,7 +94,7 @@ Sun, 27 Dec 2026
 Sunrise
 </text>
 <text fill="#fff6e5" font-size="19" font-weight="600" x="74" y="161">
-07:36
+07:37
 </text>
 <path d="M19 11a6 6 0 1 1-12 0 6 6 0 1 1 12 0M13 0v2m0 18v2M2 11h2m18 0h2M5 3l2 2m12 12 2 2M5 19l2-2M19 5l2-2" fill="none" stroke="#ffca85" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" transform="translate(206 137)"/>
 <text fill="#c6d5d4" font-size="12" x="244" y="140">
@@ -108,7 +108,7 @@ Solar noon
 Sunset
 </text>
 <text fill="#fff6e5" font-size="19" font-weight="600" x="428" y="161">
-16:45
+16:46
 </text>
 <path d="M158 134v25M348 134v25" stroke="#f6cf99" stroke-opacity="0.3"/>
 </g>
