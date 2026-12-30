@@ -56,7 +56,7 @@ The horizon assumes sea level and a clear, flat horizon. Variable refraction, te
 
 ## Publishing (optional; not required for local use)
 
-Keep both themes in `config.toml` for publication. Allow `GITHUB_TOKEN` write access and workflow pushes to the default branch; review any branch protection policy. The scheduled/manual updater runs `generate --daily` on the default branch, checks that all four SVGs have the same date and stages only those files. It commits only if bytes changed and never force-pushes or changes commit dates.
+Keep both themes in `config.toml` for publication. Allow `GITHUB_TOKEN` write access and workflow pushes to the default branch; review any branch protection policy. The scheduled/manual updater runs `generate --daily` on the default branch, checks that all four SVGs have the same date and stages only those files. It makes one automated commit per local dashboard date, even if the SVGs are unchanged. Repeat runs skip that date unless the SVGs differ, in which case the workflow fails rather than committing twice. It never force-pushes or changes commit dates.
 
 Commit authorship is configured for the repository, never taken from whoever starts or re-runs the workflow:
 
