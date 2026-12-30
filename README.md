@@ -29,7 +29,9 @@ Set your location in `config.toml`, generate the images and publish `assets/` in
 
 Times are local. A dash means the event does not occur on that date. The gold dot marks the selected date on the daylight curve, calculated for every local day of the year. The landscape is illustrative, not a live sun position. The SVG title uses `dashboard.title`; its description includes exact daylight and night durations and seasonal events.
 
-The birds, clouds, sunlight and reflections use native SVG animation (SMIL), without scripts or CSS keyframes. A reduced-motion media query hides the animated layers in viewers that honor it. [GitHub does not officially support SVG animation](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files#viewing-images), so both layouts also work as still images.
+The landscape changes with each local date. Spring blossoms give way to summer greenery, autumn leaves and snowy peaks. Colors and sunlight blend gradually around the local equinoxes and solstices, with reversed seasons in the Southern Hemisphere and less contrast near the equator. These are seasonal illustrations, not weather observations.
+
+The birds, clouds, reflections and falling petals, leaves or snow use native SVG animation (SMIL), without scripts or CSS keyframes. A reduced-motion media query hides the animated layers in viewers that honor it. [GitHub does not officially support SVG animation](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files#viewing-images), so both layouts also work as still images.
 
 ## Local setup
 
@@ -56,7 +58,7 @@ The horizon assumes sea level and a clear, flat horizon. Variable refraction, te
 
 ## Publishing (optional; not required for local use)
 
-Keep both themes in `config.toml` for publication. Allow `GITHUB_TOKEN` write access and workflow pushes to the default branch; review any branch protection policy. The scheduled/manual updater runs `generate --daily` on the default branch, checks that all four SVGs have the same date and stages only those files. It commits only if bytes changed and never force-pushes or changes commit dates.
+Keep both themes in `config.toml` for publication. Allow `GITHUB_TOKEN` write access and workflow pushes to the default branch; review any branch protection policy. The scheduled/manual updater runs `generate --daily` on the default branch, checks that all four SVGs have the same date and stages only those files. It makes one automated commit per local dashboard date, even if the SVGs are unchanged. Repeat runs skip that date unless the SVGs differ, in which case the workflow fails rather than committing twice. It never force-pushes or changes commit dates.
 
 Commit authorship is configured for the repository, never taken from whoever starts or re-runs the workflow:
 

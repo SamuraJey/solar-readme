@@ -34,7 +34,7 @@ jobs:
           key: ${{ runner.os }}-cargo-stable-${{ hashFiles('**/Cargo.lock') }}
       - name: Generate dashboards
         run: cargo run --locked --release -- generate --daily --output-dir assets
-      - name: Commit only changed artifacts
+      - name: Commit once per dashboard date
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
           COMMIT_MODE: ${{ vars.COMMIT_MODE }}
@@ -50,12 +50,12 @@ jobs:
             grep -q "solar-calendar-date=$artifact_date" "$asset" || { echo "Missing or inconsistent date: $asset" >&2; exit 1; }
           done
           git add -- "${assets[@]}"
-          if git diff --cached --quiet; then
-            echo 'Dashboard already up to date'
-            exit 0
-          fi
           message="chore(calendar): daily solar update for ${artifact_date} [automated]"
           if git log --format=%s --fixed-strings --grep="$message" -1 | grep -Fxq "$message"; then
+            if git diff --cached --quiet; then
+              echo "Already committed for ${artifact_date}"
+              exit 0
+            fi
             echo "An automatic commit already exists for ${artifact_date}; refusing a duplicate" >&2
             exit 1
           fi
@@ -77,5 +77,5 @@ jobs:
           esac
           git config user.name "$commit_name"
           git config user.email "$commit_email"
-          git commit -m "$message"
+          git commit --allow-empty -m "$message"
           git push origin "HEAD:${DEFAULT_BRANCH}"
