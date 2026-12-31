@@ -1,7 +1,7 @@
 <svg aria-describedby="details" aria-labelledby="title" font-family="Arial, Helvetica, sans-serif" height="176" role="img" viewBox="0 0 520 176" width="520" xmlns="http://www.w3.org/2000/svg">
-<title id="title">Solar Calendar — Rome, Italy — 2026-12-30</title>
-<desc id="details">Local time (Europe/Rome). Sunrise: 07:37. Solar noon: 12:12. Sunset: 16:47. Daylight: 09:10:13. Night: 14:49:47. Change since yesterday: +35 seconds. Day 364 of 365. Next: March equinox (20 Mar 2027 21:24). March equinox: 20 Mar 15:45, spring begins. June solstice: 21 Jun 10:24, summer begins. September equinox: 23 Sep 02:05, autumn begins. December solstice: 21 Dec 21:50, winter begins. </desc>
-<metadata>solar-calendar-date=2026-12-30</metadata>
+<title id="title">Solar Calendar — Rome, Italy — 2026-12-31</title>
+<desc id="details">Local time (Europe/Rome). Sunrise: 07:37. Solar noon: 12:12. Sunset: 16:48. Daylight: 09:10:51. Night: 14:49:09. Change since yesterday: +38 seconds. Day 365 of 365. Next: March equinox (20 Mar 2027 21:24). March equinox: 20 Mar 15:45, spring begins. June solstice: 21 Jun 10:24, summer begins. September equinox: 23 Sep 02:05, autumn begins. December solstice: 21 Dec 21:50, winter begins. </desc>
+<metadata>solar-calendar-date=2026-12-31</metadata>
 <defs>
 <clipPath id="frame">
 <rect height="176" rx="10" width="520"/>
@@ -16,30 +16,30 @@
             .motion { display: none }
             .still { display: inline }
         }</style>
-<rect fill="#ddecf7" height="128" width="520"/>
+<rect fill="#ddecf8" height="128" width="520"/>
 <g transform="translate(0 10.7)">
-<g class="motion" fill="#fe9666" opacity="0">
+<g class="motion" fill="#fe9767" opacity="0">
 <animate attributeName="opacity" calcMode="spline" dur="8s" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" keyTimes="0;0.5;1" repeatCount="indefinite" values="0.04;0.25;0.04"/>
 <circle cx="389" cy="61" opacity="0.45" r="53"/>
 <circle cx="389" cy="61" r="46"/>
 </g>
-<circle cx="389" cy="61" fill="#fe9666" r="39"/>
+<circle cx="389" cy="61" fill="#fe9767" r="39"/>
 </g>
 <g class="motion">
-<path d="M263 58Q275 55 289 55Q300 47 317 53Q328 52 335 56L362 58Z M412 33Q426 31 435 31Q448 23 460 28Q472 26 479 30L503 33Z" fill="#fe9666" opacity="0.34">
+<path d="M263 58Q275 55 289 55Q300 47 317 53Q328 52 335 56L362 58Z M412 33Q426 31 435 31Q448 23 460 28Q472 26 479 30L503 33Z" fill="#fe9767" opacity="0.34">
 <animateTransform attributeName="transform" calcMode="spline" dur="18s" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" keyTimes="0;0.5;1" repeatCount="indefinite" type="translate" values="-19 0;22 0;-19 0"/>
 </path>
-<path d="M312 56Q332 54 343 54Q352 49 366 54L394 56Z M394 43Q410 42 423 39Q432 37 447 41L464 43Z M323 64H388L373 66H323Z" fill="#ddecf7" opacity="0.9">
+<path d="M312 56Q332 54 343 54Q352 49 366 54L394 56Z M394 43Q410 42 423 39Q432 37 447 41L464 43Z M323 64H388L373 66H323Z" fill="#ddecf8" opacity="0.9">
 <animateTransform attributeName="transform" calcMode="spline" dur="12s" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" keyTimes="0;0.5;1" repeatCount="indefinite" type="translate" values="-16 0;19 0;-16 0"/>
 </path>
 </g>
-<path d="M203 105l48-17 11 1 36-19 9 2 17-9 13 7 12-1 27 12 22-9 8 1 38-23 13 5 18-11 45 12v54H203z" fill="#90abc7"/>
-<path d="M278 81L298 70 307 72 324 63 337 70 349 69 367 77 346 73 337 76 326 68 319 75 318 71 306 77 298 74Z M418 66L444 50 457 55 475 44 511 54 484 51 480 55 473 49 460 62 450 58 441 61 445 54Z" fill="#f3faff" opacity="0.97"/>
-<path d="M155 114l53-12 25 1 37-14 16-1 21-8 16 6 13-1 29 10 21 2 29-8 18-10 14-1 31-20 42 13v46H155z" fill="#527698"/>
-<path d="M256 100H490v27H256z" fill="#b4d3e7"/>
-<path d="M365 100h47l-8 2h-35z M355 109l46-1 10 2h-38z M366 119l28-2 6 2z" fill="#fe9666"/>
+<path d="M203 105l48-17 11 1 36-19 9 2 17-9 13 7 12-1 27 12 22-9 8 1 38-23 13 5 18-11 45 12v54H203z" fill="#90abc8"/>
+<path d="M278 81L298 70 307 72 324 63 337 70 349 69 367 77 346 73 337 76 326 68 319 75 318 71 306 77 298 74Z M418 66L444 50 457 55 475 44 511 54 484 51 480 55 473 49 460 62 450 58 441 61 445 54Z" fill="#f3faff" opacity="0.98"/>
+<path d="M155 114l53-12 25 1 37-14 16-1 21-8 16 6 13-1 29 10 21 2 29-8 18-10 14-1 31-20 42 13v46H155z" fill="#527699"/>
+<path d="M256 100H490v27H256z" fill="#b4d3e8"/>
+<path d="M365 100h47l-8 2h-35z M355 109l46-1 10 2h-38z M366 119l28-2 6 2z" fill="#fe9767"/>
 <g class="motion">
-<path d="M377 104h47l-28 2h-31z M374 113h31l-19 2h-24z" fill="#fe9666">
+<path d="M377 104h47l-28 2h-31z M374 113h31l-19 2h-24z" fill="#fe9767">
 <animateTransform attributeName="transform" calcMode="spline" dur="6s" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" keyTimes="0;0.5;1" repeatCount="indefinite" type="translate" values="-6 0;6 0;-6 0"/>
 </path>
 <path d="M375 101h22l-5 1h-17z M365 109h19l-4 1h-16z M382 117h13l-6 1h-10z" fill="#fff3dc">
@@ -47,7 +47,7 @@
 </path>
 </g>
 <path d="M0 105Q44 103 89 111T196 109L244 98 261 99 290 94 313 98 347 103 303 105 330 108 279 111 327 116 375 123 413 114 453 109 414 105 448 99 470 87 491 86 520 73V176H0z" fill="#193b40"/>
-<path d="M231 100q-6-4 0-7q1-6 7-4q4-1 5 5q4 4-2 6Z M258 99q-5-8 3-10q4-6 9 1q5 0 5 8Z M460 94q-4-7 4-11q2-9 10-7q6-1 8 6q6 4 2 9Z M485 89q-6-9 0-12q-1-8 7-8q6-5 13 3q8 4 4 13Z" fill="#a4b8c7" opacity="0.03"/>
+<path d="M231 100q-6-4 0-7q1-6 7-4q4-1 5 5q4 4-2 6Z M258 99q-5-8 3-10q4-6 9 1q5 0 5 8Z M460 94q-4-7 4-11q2-9 10-7q6-1 8 6q6 4 2 9Z M485 89q-6-9 0-12q-1-8 7-8q6-5 13 3q8 4 4 13Z" fill="#a4b8c8" opacity="0.02"/>
 <path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#193b40" transform="translate(246 85) scale(0.36)"/>
 <path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#193b40" transform="translate(258 89) scale(0.28)"/>
 <path d="M0 0l-3 12 2-1-5 11 4-2-6 12 5-2-7 13 9-3v6h2v-6l9 3-7-13 5 2-6-12 4 2-5-11 2 1z" fill="#193b40" transform="translate(273 78) scale(0.48)"/>
@@ -80,19 +80,19 @@
 </g>
 </g>
 <g class="motion">
-<g opacity="0.97">
+<g opacity="0.98">
 <path d="M263 10h.1M294 34h.1M318 9h.1M340 52h.1M366 24h.1M393 6h.1M417 39h.1M444 16h.1M469 47h.1M498 29h.1M507 3h.1" fill="#ffffff" stroke="#ffffff" stroke-linecap="round" stroke-width="1.7">
 <animateTransform attributeName="transform" begin="-7s" dur="11s" repeatCount="indefinite" type="translate" values="0 -32;12 -5;5 20;20 48;12 72"/>
 <animate attributeName="opacity" begin="-7s" dur="11s" keyTimes="0;0.23;0.72;1" repeatCount="indefinite" values="0;1;1;0"/>
 </path>
 </g>
-<g opacity="0.97">
+<g opacity="0.98">
 <path d="M279 37h.1M301 8h.1M325 28h.1M357 12h.1M388 46h.1M407 19h.1M436 5h.1M459 32h.1M487 12h.1M505 41h.1" fill="#eef8ff" stroke="#eef8ff" stroke-linecap="round" stroke-width="2.8">
 <animateTransform attributeName="transform" begin="-2s" dur="8s" repeatCount="indefinite" type="translate" values="0 -32;12 -5;5 20;20 48;12 72"/>
 <animate attributeName="opacity" begin="-2s" dur="8s" keyTimes="0;0.23;0.72;1" repeatCount="indefinite" values="0;1;1;0"/>
 </path>
 </g>
-<g opacity="0.03">
+<g opacity="0.02">
 <path d="M263 8q9 0 10 6q-8 1 -10 -6M303 38q3 -8 10 -7q-2 7 -10 7M354 14q8 1 7 8q-6 -1 -7 -8M427 35q4 -7 11 -5q-4 6 -11 5M470 6q10 1 9 7q-7 0 -9 -7" fill="#ed8636">
 <animateTransform attributeName="transform" begin="-3s" dur="7s" repeatCount="indefinite" type="translate" values="0 -32;12 -5;5 20;20 48;12 72"/>
 <animate attributeName="opacity" begin="-3s" dur="7s" keyTimes="0;0.23;0.72;1" repeatCount="indefinite" values="0;1;1;0"/>
@@ -105,11 +105,11 @@
 Rome, Italy
 </text>
 <text fill="#1c3640" font-family="Georgia, &apos;Times New Roman&apos;, serif" font-size="38" x="23" y="69">
-9h 10m
+9h 11m
 <tspan dx="8" fill="#46545b" font-family="Arial, Helvetica, sans-serif" font-size="15">daylight</tspan>
 </text>
 <text fill="#46545b" font-size="14" x="24" y="92">
-Wed, 30 Dec 2026
+Thu, 31 Dec 2026
 </text>
 </g>
 <g>
@@ -132,9 +132,9 @@ Solar noon
 Sunset
 </text>
 <text fill="#fff6e5" font-size="19" font-weight="600" x="428" y="161">
-16:47
+16:48
 </text>
-<path d="M158 134v25M348 134v25" stroke="#b4d3e7" stroke-opacity="0.3"/>
+<path d="M158 134v25M348 134v25" stroke="#b4d3e8" stroke-opacity="0.3"/>
 </g>
 </g>
 </svg>
