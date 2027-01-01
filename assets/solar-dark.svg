@@ -1,7 +1,7 @@
 <svg aria-describedby="details" aria-labelledby="title" font-family="Arial, Helvetica, sans-serif" height="176" role="img" viewBox="0 0 520 176" width="520" xmlns="http://www.w3.org/2000/svg">
-<title id="title">Solar Calendar — Rome, Italy — 2026-12-31</title>
-<desc id="details">Local time (Europe/Rome). Sunrise: 07:37. Solar noon: 12:12. Sunset: 16:48. Daylight: 09:10:51. Night: 14:49:09. Change since yesterday: +38 seconds. Day 365 of 365. Next: March equinox (20 Mar 2027 21:24). March equinox: 20 Mar 15:45, spring begins. June solstice: 21 Jun 10:24, summer begins. September equinox: 23 Sep 02:05, autumn begins. December solstice: 21 Dec 21:50, winter begins. </desc>
-<metadata>solar-calendar-date=2026-12-31</metadata>
+<title id="title">Solar Calendar — Rome, Italy — 2027-01-01</title>
+<desc id="details">Local time (Europe/Rome). Sunrise: 07:37. Solar noon: 12:13. Sunset: 16:49. Daylight: 09:11:33. Night: 14:48:27. Change since yesterday: +42 seconds. Day 1 of 365. Next: March equinox (20 Mar 2027 21:24). March equinox: 20 Mar 21:24, spring begins. June solstice: 21 Jun 16:10, summer begins. September equinox: 23 Sep 08:01, autumn begins. December solstice: 22 Dec 03:42, winter begins. </desc>
+<metadata>solar-calendar-date=2027-01-01</metadata>
 <defs>
 <clipPath id="frame">
 <rect height="176" rx="10" width="520"/>
@@ -17,7 +17,7 @@
             .still { display: inline }
         }</style>
 <rect fill="#16243f" height="128" width="520"/>
-<g transform="translate(0 10.7)">
+<g transform="translate(0 10.8)">
 <g class="motion" fill="#ffcd9a" opacity="0">
 <animate attributeName="opacity" calcMode="spline" dur="8s" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" keyTimes="0;0.5;1" repeatCount="indefinite" values="0.04;0.25;0.04"/>
 <circle cx="389" cy="61" opacity="0.45" r="53"/>
@@ -105,11 +105,11 @@
 Rome, Italy
 </text>
 <text fill="#fff1d8" font-family="Georgia, &apos;Times New Roman&apos;, serif" font-size="38" x="23" y="69">
-9h 11m
+9h 12m
 <tspan dx="8" fill="#cfd5e3" font-family="Arial, Helvetica, sans-serif" font-size="15">daylight</tspan>
 </text>
 <text fill="#cfd5e3" font-size="14" x="24" y="92">
-Thu, 31 Dec 2026
+Fri, 1 Jan 2027
 </text>
 </g>
 <g>
@@ -125,14 +125,14 @@ Sunrise
 Solar noon
 </text>
 <text fill="#fff6e5" font-size="19" font-weight="600" x="244" y="161">
-12:12
+12:13
 </text>
 <path d="M1 18h24M5 18a8 8 0 0 1 16 0M13 0v7m-4-4 4 4 4-4M5 9 2 6m19 3 3-3" fill="none" stroke="#ffca85" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" transform="translate(390 137)"/>
 <text fill="#c6d5d4" font-size="12" x="428" y="140">
 Sunset
 </text>
 <text fill="#fff6e5" font-size="19" font-weight="600" x="428" y="161">
-16:48
+16:49
 </text>
 <path d="M158 134v25M348 134v25" stroke="#7498b7" stroke-opacity="0.3"/>
 </g>
